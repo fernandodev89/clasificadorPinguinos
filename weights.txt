@@ -1,0 +1,4 @@
+list(list(
+  matrix(c(...), nrow=3, byrow=TRUE),
+  matrix(c(...), nrow=1, byrow=TRUE)
+))
